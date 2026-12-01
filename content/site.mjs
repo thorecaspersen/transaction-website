@@ -5,9 +5,9 @@ export const site = {
   domain: 'transaction.thore.me',
   url: 'https://transaction.thore.me',
   email: 'transaction@thore.me',
-  appStore: 'https://apps.apple.com/app/transaction/id0000000000',
+  appStore: 'https://apps.apple.com/app/id6754165722',
   googlePlay: 'https://play.google.com/store/apps/details?id=com.transaction.mobileapp',
-  updated: L('5 November 2026', '5. november 2026'),
+  updated: L('1 December 2026', '1. december 2026'),
   tagline: L('Your payments, with extra detail', 'Dine betalinger med ekstra detaljer'),
   requirements: L('iPhone with iOS 17 or newer · Android 8.0 or newer', 'iPhone med iOS 17 eller nyere · Android 8.0 eller nyere'),
 };
